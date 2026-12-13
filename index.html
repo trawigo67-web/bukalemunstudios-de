@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bukalemun Studios – Serien, Social-Media-Content, KI und Leads aus Köln</title>
+<link rel="canonical" href="https://bukalemunstudios.de/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#08171a">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bricolage-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-latin.woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bukalemun Studios">
+<meta property="og:title" content="Bukalemun Studios – Jede Geschichte hat ihre Farbe">
+<meta property="og:description" content="Studio aus Köln: die Serie 1453, der Kanal WAS WENN, KI-Assistenten von XenoSmart und der Falschtank-Notdienst Tankdoktor. Deutsch, Türkisch, Englisch.">
+<meta property="og:url" content="https://bukalemunstudios.de/">
+<meta property="og:image" content="https://bukalemunstudios.de/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Bukalemun Studios", "url": "https://bukalemunstudios.de/", "logo": "https://bukalemunstudios.de/og.png", "image": "https://bukalemunstudios.de/og.png", "email": "info@bukalemunstudios.de", "slogan": "Jede Geschichte hat ihre Farbe.", "description": "Studio aus Köln für Serien und Social-Media-Content, KI-Dienstleistungen und Leads. Deutsch, Türkisch, Englisch.", "address": {"@type": "PostalAddress", "streetAddress": "Iltisweg 8", "postalCode": "51147", "addressLocality": "Köln", "addressCountry": "DE"}, "areaServed": ["DE", "TR"], "knowsLanguage": ["de", "tr", "en"], "founder": {"@type": "Person", "name": "Timur Özkan"}, "sameAs": ["https://www.youtube.com/@bukalemunstudios", "https://www.youtube.com/@waswenn6767"], "brand": [{"@type": "Brand", "name": "XenoSmart", "url": "https://xenosmart.de/"}, {"@type": "Brand", "name": "Tankdoktor", "url": "https://tankdoktor.de/"}, {"@type": "Brand", "name": "WAS WENN", "url": "https://www.youtube.com/@waswenn6767"}]}</script>
+<meta name="description" content="Bukalemun Studios aus Köln: die Serie 1453 und der Kanal WAS WENN auf YouTube, Social-Media-Content, KI-Assistenten von XenoSmart und neue Kundenanfragen für Ihren Betrieb. Deutsch, Türkisch, Englisch.">
+<style>
+/* Schriften liegen auf dem eigenen Server (dieselben wie auf xenosmart.de). */
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url(/fonts/bricolage-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url(/fonts/bricolage-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/instrument-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/instrument-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* Gestaltungsidee: das Chamäleon. Die Bühne oben nimmt die Farbe der Geschichte an, die gerade gezeigt wird.
+   Alles darunter bleibt ruhig; jede Marke und jedes Format trägt nur seine eigene Farbe als Akzent. */
+@property --acc{syntax:"<color>";inherits:true;initial-value:#A6D22C}
+@property --mid{syntax:"<color>";inherits:true;initial-value:#0EACAD}
+@property --acc2{syntax:"<color>";inherits:true;initial-value:#8a70e0}
+:root{
+  color-scheme:dark;
+  --ink:#08171a;
+  --ink-2:#0e2327;
+  --ink-3:#143037;
+  --line:#1f3f44;
+  --text:#eaf4f1;
+  --muted:#9db8b6;
+  --lime:#A6D22C;
+  --teal:#0EACAD;
+  --violet:#9d86ec;
+  --gold:#E9B44C;
+  --sun:#FFD84D;
+  --jade:#5FD4AE;
+  --signal:#FF8A1F;
+  --grad:linear-gradient(100deg,var(--lime),var(--teal) 48%,#8a70e0);
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Instrument Sans","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --wrap:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--ink);color:var(--text);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+p{margin:0}
+img{max-width:100%}
+::selection{background:var(--lime);color:#06201f}
+
+/* Kopf */
+.top{position:sticky;top:0;z-index:5;background:rgba(8,23,26,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding-top:13px;padding-bottom:13px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1;margin-right:auto}
+.mark img{mix-blend-mode:screen;display:block}
+.wm{display:flex;flex-direction:column}
+.mark b{font:800 21px/1 var(--display);letter-spacing:.05em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wm span{font:600 10px/1 var(--display);letter-spacing:.5em;color:var(--muted);margin-top:5px}
+.nav{display:flex;gap:24px;flex-wrap:wrap}
+.nav a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:500;padding:4px 0}
+.nav a:hover{color:var(--text)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--muted);font:600 13px var(--body);padding:8px 13px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--text);color:var(--ink)}
+
+/* Knöpfe */
+.btn{display:inline-block;text-decoration:none;font:700 16px/1.2 var(--display);padding:14px 24px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--text);cursor:pointer}
+.btn:hover{border-color:var(--muted)}
+.btn.main{background:var(--grad);color:#06201f;border-color:transparent}
+.btn.main:hover{filter:brightness(1.08)}
+.btn.sm{padding:9px 16px;font-size:14px}
+
+/* Bühne */
+.hero{--acc:#A6D22C;--mid:#0EACAD;--acc2:#8a70e0;transition:--acc .9s ease,--mid .9s ease,--acc2 .9s ease;padding:72px 0 0;position:relative;overflow:hidden}
+.hero[data-s="s1453"]{--acc:#F2C864;--mid:#E9A23B;--acc2:#E0703F}
+.hero[data-s="ww"]{--acc:#FFE680;--mid:#FFD23F;--acc2:#FFB020}
+.hero[data-s="xeno"]{--acc:#A5EBD3;--mid:#5FD4AE;--acc2:#2FB392}
+.hero[data-s="tank"]{--acc:#FFB866;--mid:#FF8A1F;--acc2:#F4720F}
+.hero::before{content:"";position:absolute;right:-12%;top:-30%;width:70%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(closest-side,color-mix(in srgb,var(--mid) 26%,transparent),transparent 70%);pointer-events:none}
+.heroin{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:48px;align-items:center;position:relative}
+h1{font-size:clamp(44px,7.4vw,94px);font-weight:800;line-height:.97;letter-spacing:-.015em;margin:0 0 26px;max-width:11ch}
+h1 em{font-style:normal;background:linear-gradient(100deg,var(--acc),var(--mid) 55%,var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:52ch}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.hero .btn.main{background:linear-gradient(100deg,var(--acc),var(--mid) 55%,var(--acc2))}
+
+.stage{display:grid;min-width:0}
+.story{grid-area:1/1;min-width:0;opacity:0;visibility:hidden;transition:opacity .6s ease,visibility 0s .6s}
+.story.on{opacity:1;visibility:visible;transition:opacity .6s ease}
+.vis{display:block;position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--ink-2);border:1px solid var(--line);
+  box-shadow:0 40px 90px -40px color-mix(in srgb,var(--mid) 60%,transparent)}
+.vis img{width:100%;height:100%;object-fit:cover;display:block}
+.vis.logo{display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#12333a,var(--ink-2) 70%)}
+.vis.logo img{width:62%;height:auto;object-fit:contain;mix-blend-mode:screen}
+.vis.chatbig{background:#E7ECE6;color:#13231F;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:8% 7%}
+.vis.chatbig span{max-width:82%;padding:14px 18px;border-radius:20px;font-size:clamp(15px,1.5vw,19px);line-height:1.4;box-shadow:0 1px 2px rgba(19,35,31,.12)}
+.vis.chatbig .me{align-self:flex-end;background:#D9F0E4;border-bottom-right-radius:6px}
+.vis.chatbig .bot{align-self:flex-start;background:#fff;border-bottom-left-radius:6px}
+.vis.sign{background:#06323B;padding:5%;display:grid}
+.vis.sign div{border:3px solid #fff;border-radius:16px;background:#0B4650;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:6% 8%}
+.vis.sign b{font:800 clamp(26px,3.5vw,46px)/1.04 var(--display);letter-spacing:-.01em}
+.vis.sign b + b{color:#FFA94A}
+.vis.sign i{font:800 clamp(18px,2vw,26px)/1 var(--display);font-style:normal;margin-top:18px;align-self:flex-start;background:var(--signal);color:#1C1305;padding:8px 16px;border-radius:999px}
+.cap{display:flex;gap:10px 18px;align-items:baseline;flex-wrap:wrap;margin-top:16px;color:var(--muted);font-size:15.5px}
+.cap span{flex:1 1 240px}
+.cap a{color:var(--acc);font-weight:600;white-space:nowrap}
+
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) auto;gap:0 22px;margin-top:56px;position:relative}
+.tabs [role=tab]{position:relative;background:none;border:0;border-top:2px solid var(--line);padding:16px 0 26px;text-align:left;color:var(--muted);cursor:pointer;font:400 14.5px/1.35 var(--body);min-width:0}
+.tabs [role=tab] b{display:block;font:700 18px/1.2 var(--display);color:var(--text);margin-bottom:3px}
+.tabs [role=tab]:hover b{color:var(--acc)}
+.tabs [role=tab]::before{content:"";position:absolute;left:0;top:-2px;height:2px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.tabs [role=tab][aria-selected="true"]::before{width:100%}
+.tabs [role=tab][aria-selected="true"] b{color:var(--acc)}
+.hero.auto .tabs [role=tab][aria-selected="true"]::before{animation:fill 6.5s linear both}
+@keyframes fill{from{width:0}to{width:100%}}
+.pause{align-self:start;margin-top:14px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--muted);cursor:pointer;display:grid;place-items:center}
+.pause:hover{color:var(--text);border-color:var(--muted)}
+.pause::before{content:"";width:10px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor}
+.pause[aria-pressed="true"]::before{width:0;height:0;border:0;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+
+/* Abschnitte */
+.sec{padding:84px 0;border-top:1px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:16px 48px;align-items:end;margin-bottom:44px}
+h2{font-size:clamp(30px,4.3vw,48px);font-weight:800;letter-spacing:-.02em;line-height:1.04}
+.head p{color:var(--muted);max-width:46ch}
+
+/* Videos: zwei Kanäle, je eine Leiste zum Durchblättern */
+.vblock{--c:var(--gold)}
+.vblock.ww{--c:var(--sun)}
+.vblock + .vblock{margin-top:64px}
+.chan{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:22px}
+.av{width:58px;height:58px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--ink-2);border:1px solid var(--line)}
+.av img{mix-blend-mode:screen;display:block}
+.av.q{background:#FFD43B;color:#1c1c1c;font:800 32px/1 var(--display);border:0}
+.who{min-width:0;flex:1 1 300px}
+.who h3{font-size:26px;font-weight:800;letter-spacing:-.01em}
+.who h3 small{font:500 15px var(--body);color:var(--c);margin-left:8px;letter-spacing:0;white-space:nowrap}
+.who p{color:var(--muted);max-width:60ch}
+.act{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.arrows{display:flex;gap:8px}
+.arrows button{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--text);cursor:pointer;font-size:18px;line-height:1}
+.arrows button:hover{border-color:var(--muted)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 18px;margin:0;list-style:none;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.rail li{flex:none;width:clamp(240px,27vw,318px);scroll-snap-align:start}
+.rail.tall li{width:clamp(140px,15vw,176px)}
+.vcard{display:block;text-decoration:none}
+.th{display:block;position:relative;border-radius:14px;overflow:hidden;background:var(--ink-2);aspect-ratio:16/9}
+.tall .th{aspect-ratio:9/16}
+.th img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
+.vcard:hover .th img{transform:scale(1.05)}
+.dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);font:600 12px var(--body);padding:2px 7px;border-radius:6px;color:#fff}
+.pl{position:absolute;left:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 16px rgba(0,0,0,.45)}
+.pl::before{content:"";border-left:13px solid #08171a;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.vis .pl{left:auto;right:18px;bottom:18px;width:64px;height:64px}
+.vis .pl::before{border-left-width:20px;border-top-width:13px;border-bottom-width:13px;margin-left:6px}
+.vk{display:block;margin-top:12px;font:600 14px var(--body);color:var(--c)}
+.vt{display:block;font:600 17px/1.3 var(--display);margin-top:2px;overflow-wrap:anywhere}
+.th + .vt{margin-top:12px}
+.sub{font:700 18px var(--display);margin:26px 0 12px}
+
+/* Player */
+dialog{border:1px solid var(--line);padding:0;background:#000;color:var(--text);border-radius:16px;width:min(980px,94vw);overflow:hidden}
+dialog.tall{width:min(400px,94vw)}
+dialog::backdrop{background:rgba(3,10,12,.88)}
+.pbar{display:flex;align-items:center;gap:14px;padding:8px 8px 8px 16px;background:var(--ink-2)}
+.pbar strong{flex:1;min-width:0;font:700 15px var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pbar a{font-size:14px;color:var(--muted);white-space:nowrap}
+.pbar button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--text);font-size:26px;line-height:1;cursor:pointer;flex:none}
+.pbar button:hover{background:var(--ink-3)}
+.frame{aspect-ratio:16/9;background:#000}
+dialog.tall .frame{aspect-ratio:9/16;max-height:80vh;margin:0 auto}
+.frame iframe{width:100%;height:100%;border:0;display:block}
+
+/* Projekte: eine Liste mit Stand */
+.board h3{font-size:22px;font-weight:700;margin:52px 0 10px}
+.board h3:first-child{margin-top:0}
+.board ul{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.board li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.board .t{font:700 20px/1.3 var(--display)}
+.board .t a{text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:2px;text-underline-offset:5px}
+.board .t a:hover{text-decoration-color:var(--lime)}
+.board li p{color:var(--muted);grid-column:1;max-width:64ch}
+.st{grid-column:2;grid-row:1 / span 2;display:inline-flex;align-items:center;gap:9px;font:500 15px var(--body);color:var(--text);white-space:nowrap}
+.st::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--muted)}
+.st.a::before{background:var(--lime)}
+.st.b::before{background:#3fd0d1;box-shadow:0 0 0 4px rgba(63,208,209,.18)}
+.st.c::before{background:var(--violet)}
+.st.d::before{background:none;border:2px solid var(--muted)}
+.note{color:var(--muted);font-size:15px;margin-top:16px}
+
+/* Leistungen: vier Zeilen */
+.svc article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px 48px;padding:30px 0;border-top:1px solid var(--line)}
+.svc article:first-child{border-top:0;padding-top:0}
+.svc h3{font-size:26px;font-weight:700;letter-spacing:-.01em}
+.svc p{color:var(--muted);max-width:60ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.tags li{font-size:13.5px;font-weight:500;padding:5px 12px;border-radius:999px;background:var(--ink-2);border:1px solid var(--line);color:var(--text)}
+.bcard .tags li{background:var(--ink-3)}
+a.more{display:inline-block;margin-top:14px;color:var(--lime);font-weight:600}
+
+/* Marken: jede in ihrer Farbe */
+.brands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.bcard{--b:var(--jade);background:var(--ink-2);border:1px solid var(--line);border-radius:22px;padding:34px;display:flex;flex-direction:column;gap:18px;min-width:0;border-top:4px solid var(--b)}
+.bcard.tank{--b:var(--signal)}
+.bcard h3{font-size:38px;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.bcard .tag{color:var(--b);font-weight:600;margin-top:4px}
+.bcard p{color:var(--muted)}
+.pk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pk li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;font-size:15.5px;color:var(--muted);line-height:1.45}
+.pk b{color:var(--text);font:700 16px/1.4 var(--display)}
+.chat{display:grid;gap:8px;background:#E7ECE6;color:#13231F;border-radius:16px;padding:16px}
+.bub{max-width:86%;padding:9px 13px;border-radius:15px;font-size:14.5px;line-height:1.4;box-shadow:0 1px 2px rgba(19,35,31,.1)}
+.bub.me{justify-self:end;background:#D9F0E4;border-bottom-right-radius:4px}
+.bub.bot{justify-self:start;background:#fff;border-bottom-left-radius:4px}
+.chat small{color:#56655F;font-size:12.5px;justify-self:center;margin-top:2px}
+.big{font:800 clamp(60px,9vw,104px)/.9 var(--display);color:var(--b);letter-spacing:-.03em}
+.bl{display:flex;gap:8px 22px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.bl a{font:700 16px var(--display);color:var(--b)}
+
+/* Ablauf */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px;counter-reset:s;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;min-width:0}
+.steps li::before{content:counter(s);display:block;font:800 58px/1 var(--display);background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+.steps h3{font-size:22px;font-weight:700;margin-bottom:6px}
+.steps p{color:var(--muted)}
+
+/* Kontakt */
+.contact{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px 48px;align-items:center}
+.contact h2{font-size:clamp(34px,5vw,60px)}
+.contact p{color:var(--muted);margin-top:14px;max-width:40ch}
+.mail{font:800 clamp(21px,3.3vw,38px)/1.15 var(--display);letter-spacing:-.01em;overflow-wrap:anywhere;text-decoration:none;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.side{display:flex;flex-direction:column;gap:18px;align-items:flex-start;min-width:0}
+
+/* Fuß und Rechtliches */
+footer{border-top:1px solid var(--line);padding:36px 0 56px;color:var(--muted);font-size:14.5px}
+footer .row{display:flex;gap:10px 24px;flex-wrap:wrap;justify-content:space-between;margin-bottom:22px}
+.sites{display:flex;gap:8px 22px;flex-wrap:wrap;align-items:baseline;margin-bottom:24px}
+.sites b{color:var(--text);font-family:var(--display)}
+.sites a{color:var(--text)}
+details{border-top:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;color:var(--text)}
+details div{max-width:72ch;padding-top:10px;display:grid;gap:10px}
+
+@media (max-width:940px){
+  .heroin{grid-template-columns:minmax(0,1fr);gap:36px}
+  .tabs{display:flex;gap:0 20px;overflow-x:auto;scrollbar-width:none;margin-top:40px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs [role=tab]{flex:none;width:168px}
+  .pause{flex:none}
+  .head{grid-template-columns:minmax(0,1fr)}
+  .brands{grid-template-columns:minmax(0,1fr)}
+  .contact{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:720px){
+  html{scroll-padding-top:112px}
+  .hero{padding-top:44px}
+  .sec{padding:60px 0}
+  .nav{order:3;width:100%;gap:10px;justify-content:space-between;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{font-size:14px}
+  .vis{border-radius:16px}
+  .vis .pl{width:52px;height:52px;right:12px;bottom:12px}
+  .arrows{display:none}
+  .svc article{grid-template-columns:minmax(0,1fr)}
+  .board li{grid-template-columns:minmax(0,1fr)}
+  .st{grid-column:1;grid-row:auto;margin-top:8px}
+  .bcard{padding:24px}
+  .bcard h3{font-size:32px}
+  .pk li{grid-template-columns:minmax(0,1fr);gap:0}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero,.story,.story.on,.th img{transition:none}
+  .hero.auto .tabs [role=tab][aria-selected="true"]::before{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="mark" href="#top" aria-label="Bukalemun Studios"><img src="/img/mark.webp" alt="" width="35" height="40"><span class="wm"><b>BUKALEMUN</b><span>STUDIOS</span></span></a>
+    <nav class="nav" aria-label="Seite">
+      <a href="#videos" data-i="nav1">Videos</a>
+      <a href="#projekte" data-i="nav2">Projekte</a>
+      <a href="#leistungen" data-i="nav3">Leistungen</a>
+      <a href="#marken" data-i="nav5">Marken</a>
+      <a href="#kontakt" data-i="nav4">Kontakt</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Sprache · Dil · Language">
+      <button type="button" data-l="de" aria-pressed="true">DE</button>
+      <button type="button" data-l="tr" aria-pressed="false">TR</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero" data-s="studio">
+    <div class="wrap">
+      <div class="heroin">
+        <div>
+          <h1 data-i="h1">Jede Geschichte hat ihre <em>Farbe.</em></h1>
+          <p class="lead" data-i="lead">Bukalemun Studios aus Köln produziert Serien und Kurzvideos für YouTube, richtet KI-Assistenten für Betriebe ein und bringt neue Kundenanfragen. Auf Deutsch, Türkisch und Englisch.</p>
+          <div class="cta">
+            <a class="btn main" href="#videos" data-i="cta1">Videos ansehen</a>
+            <a class="btn" href="#kontakt" data-i="cta2">Projekt anfragen</a>
+          </div>
+        </div>
+
+        <div class="stage">
+          <div class="story on" id="st-studio" role="tabpanel" aria-labelledby="tb-studio">
+            <div class="vis logo"><img src="/img/logo.webp" alt="Bukalemun Studios Logo" width="576" height="528"></div>
+            <p class="cap"><span data-i="cp0">Ein Studio, viele Geschichten. Jede bekommt ihre eigene Farbe.</span><a href="#projekte" data-i="ca0">Alle Projekte ansehen</a></p>
+          </div>
+          <div class="story" id="st-s1453" role="tabpanel" aria-labelledby="tb-s1453" inert>
+            <a class="vis vcard" id="h1453" href="https://www.youtube.com/watch?v=q7D1Njc6pus" data-id="q7D1Njc6pus" data-title="1453"><img id="h1453i" src="/v/l/q7D1Njc6pus.webp" alt="" width="960" height="540" decoding="async"><span class="pl" aria-hidden="true"></span></a>
+            <p class="cap"><span data-i="cp1">1453 – Die Eroberung Konstantinopels. Unsere gezeichnete Serie, komplett auf YouTube.</span><a href="#videos" data-i="ca1">Alle 12 Folgen</a></p>
+          </div>
+          <div class="story" id="st-ww" role="tabpanel" aria-labelledby="tb-ww" inert>
+            <a class="vis vcard" id="hww" href="https://www.youtube.com/watch?v=9M_e116s5Qg" data-id="9M_e116s5Qg" data-title="WAS WENN"><img src="/v/l/9M_e116s5Qg.webp" alt="" width="960" height="540" decoding="async"><span class="pl" aria-hidden="true"></span></a>
+            <p class="cap"><span data-i="cp2">WAS WENN. Eine Frage pro Video, in 30 Sekunden oder in langen Folgen.</span><a href="https://www.youtube.com/@waswenn6767" data-i="cOpen">Kanal öffnen</a></p>
+          </div>
+          <div class="story" id="st-xeno" role="tabpanel" aria-labelledby="tb-xeno" inert>
+            <div class="vis chatbig"><span class="me" data-i="ch1">Hi, habt ihr Samstag noch was frei? Haare + Bart</span><span class="bot" data-i="ch2">Klar! Samstag ist noch frei: 10:15, 11:30 oder 14:00.</span></div>
+            <p class="cap"><span data-i="cp3">XenoSmart. Der Assistent beantwortet WhatsApp, bucht Termine und sortiert E-Mails.</span><a href="https://xenosmart.de/" data-i="b1l">Zu xenosmart.de</a></p>
+          </div>
+          <div class="story" id="st-tank" role="tabpanel" aria-labelledby="tb-tank" inert>
+            <div class="vis sign"><div><b data-i="sg1">Falsch getankt?</b><b data-i="sg2">Motor aus lassen.</b><i>24/7</i></div></div>
+            <p class="cap"><span data-i="cp4">Tankdoktor. Wir nehmen den Anruf an und schicken das nächste Team.</span><a href="https://tankdoktor.de/" data-i="b2l">Zu tankdoktor.de</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Bukalemun Studios">
+        <button type="button" role="tab" id="tb-studio" aria-controls="st-studio" aria-selected="true" data-s="studio"><b data-i="tn0">Studio</b><span data-i="tf0">Content und KI aus Köln</span></button>
+        <button type="button" role="tab" id="tb-s1453" aria-controls="st-s1453" aria-selected="false" tabindex="-1" data-s="s1453"><b>1453</b><span data-i="tf1">36 Folgen in drei Sprachen</span></button>
+        <button type="button" role="tab" id="tb-ww" aria-controls="st-ww" aria-selected="false" tabindex="-1" data-s="ww"><b>WAS WENN</b><span data-i="tf2">Über 100 Videos</span></button>
+        <button type="button" role="tab" id="tb-xeno" aria-controls="st-xeno" aria-selected="false" tabindex="-1" data-s="xeno"><b>XenoSmart</b><span data-i="tf3">KI-Assistenten für Betriebe</span></button>
+        <button type="button" role="tab" id="tb-tank" aria-controls="st-tank" aria-selected="false" tabindex="-1" data-s="tank"><b>Tankdoktor</b><span data-i="tf4">Notdienst rund um die Uhr</span></button>
+        <button type="button" class="pause" id="pause" aria-pressed="false" aria-label="Wechsel anhalten"></button>
+      </div>
+    </div>
+  </div>
+
+  <section class="sec" id="videos">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-i="vT">Auf YouTube zu sehen</h2>
+        <p data-i="vS">Zwei Kanäle, über 170 Videos. Ein Klick spielt das Video hier ab; erst dann lädt der Player von YouTube.</p>
+      </div>
+
+      <div class="vblock">
+        <div class="chan">
+          <span class="av"><img src="/img/mark.webp" alt="" width="30" height="34"></span>
+          <div class="who">
+            <h3>Bukalemun Studios <small>@bukalemunstudios</small></h3>
+            <p data-i="c1p">1453 – Die Eroberung Konstantinopels: alle 12 Folgen der gezeichneten Serie.</p>
+          </div>
+          <div class="act">
+            <a class="btn sm" id="pl1453" href="https://www.youtube.com/playlist?list=PLDvmKZCnk2ns" data-i="c1a">Ganze Playlist</a>
+            <a class="btn sm" href="https://www.youtube.com/@bukalemunstudios" data-i="cOpen">Kanal öffnen</a>
+            <span class="arrows" data-for="r1453"><button type="button" data-d="-1" aria-label="zurück">←</button><button type="button" data-d="1" aria-label="weiter">→</button></span>
+          </div>
+        </div>
+        <ul class="rail" id="r1453" tabindex="0" aria-label="1453"></ul>
+        <noscript><p class="note"><a href="https://www.youtube.com/playlist?list=PLDvmKZCnk2ns">1453 auf YouTube ansehen</a></p></noscript>
+      </div>
+
+      <div class="vblock ww">
+        <div class="chan">
+          <span class="av q" aria-hidden="true">?</span>
+          <div class="who">
+            <h3>WAS WENN <small>@waswenn6767</small></h3>
+            <p data-i="c2p">Eine Frage pro Video: Was wäre, wenn …? Wissen in 30 Sekunden und in langen Folgen.</p>
+          </div>
+          <div class="act">
+            <a class="btn sm" href="https://www.youtube.com/@waswenn6767" data-i="cOpen">Kanal öffnen</a>
+            <span class="arrows" data-for="rww"><button type="button" data-d="-1" aria-label="zurück">←</button><button type="button" data-d="1" aria-label="weiter">→</button></span>
+          </div>
+        </div>
+        <ul class="rail" id="rww" tabindex="0" aria-label="WAS WENN"></ul>
+        <h4 class="sub">Shorts</h4>
+        <ul class="rail tall" id="rsh" tabindex="0" aria-label="WAS WENN Shorts"></ul>
+        <noscript><p class="note"><a href="https://www.youtube.com/@waswenn6767">WAS WENN auf YouTube ansehen</a></p></noscript>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="projekte">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-i="pjT">Alle Projekte auf einen Blick</h2>
+        <p data-i="pjS">Was fertig ist, was läuft und was als Nächstes kommt. Stand: Dezember 2026.</p>
+      </div>
+      <div class="board">
+        <h3 data-i="g1">Eigene Formate</h3>
+        <ul>
+          <li><span class="t"><a href="/1453/" data-i="r1t">1453 – Die Eroberung Konstantinopels</a></span><span class="st a" data-i="sDone">Abgeschlossen</span><p data-i="r1p">Gezeichnete Serie: 12 Folgen, jede auf Deutsch, Türkisch und Englisch.</p></li>
+          <li><span class="t"><a href="https://payhip.com/b/JT9m8" data-i="r2t">1453 – Die Comics</a></span><span class="st a" data-i="sShop">Im Shop</span><p data-i="r2p">12 Comics zur Serie, als Download im Shop.</p></li>
+          <li><span class="t"><a href="https://www.youtube.com/@waswenn6767">WAS WENN</a></span><span class="st b" data-i="sRun">Läuft</span><p data-i="r3p">Wissens-Shorts und lange Videos auf eigenem Kanal, in drei Sprachen.</p></li>
+          <li><span class="t">Robby</span><span class="st c" data-i="sWip">In Arbeit</span><p data-i="r4p">Kurze Animationen für kleine Kinder: Zahlen, Farben und erste Wörter.</p></li>
+          <li><span class="t" data-i="r5t">Black Friday</span><span class="st d" data-i="sDev">In Entwicklung</span><p data-i="r5p">Krimiserie zwischen Ruhrgebiet und Istanbul. Acht Folgen sind geplant.</p></li>
+        </ul>
+        <h3 data-i="g2">Marken</h3>
+        <ul>
+          <li><span class="t"><a href="https://xenosmart.de/">XenoSmart</a></span><span class="st a" data-i="sLive">Online</span><p data-i="r6p">KI-Assistenten für lokale Betriebe: WhatsApp, Termine und E-Mails.</p></li>
+          <li><span class="t"><a href="https://tankdoktor.de/">Tankdoktor</a></span><span class="st a" data-i="sLive">Online</span><p data-i="r7p">Falschtank-Notdienst rund um die Uhr, mit Partnerbetrieben vor Ort.</p></li>
+        </ul>
+        <h3 data-i="g3">Für Betriebe</h3>
+        <ul>
+          <li><span class="t" data-i="r8t">Werbevideos mit KI-Avatar</span><span class="st b" data-i="sRun">Läuft</span><p data-i="r8p">Unser Avatar Yusuf stellt Läden und Produkte vor, auf Deutsch und Türkisch.</p></li>
+          <li><span class="t" data-i="r9t">Werbevideos für eine Kfz-Werkstatt</span><span class="st c" data-i="sWip">In Arbeit</span><p data-i="r9p">Kurze Clips für Social Media, Raum Rhein-Main.</p></li>
+          <li><span class="t" data-i="r12t">Markenauftritt für einen Blogger</span><span class="st c" data-i="sWip">In Arbeit</span><p data-i="r12p">Logo, Kanalgrafiken und Blog-Stil.</p></li>
+          <li><span class="t" data-i="r10t">Digitalpaket für Barbiere</span><span class="st d" data-i="sPrep">In Vorbereitung</span><p data-i="r10p">Termine, Kundenbindung und Bestellungen in einem Paket.</p></li>
+          <li><span class="t" data-i="r11t">Goldpreis-App für einen Juwelier</span><span class="st d" data-i="sPrep">In Vorbereitung</span><p data-i="r11p">Tagesaktuelle Preise für Kunden, in drei Sprachen.</p></li>
+        </ul>
+        <p class="note" data-i="g3n">Kundenprojekte nennen wir erst mit Namen, wenn der Kunde zugestimmt hat.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="leistungen">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-i="svcT">Was wir für Sie machen</h2>
+        <p data-i="svcS">Vier Bereiche, ein Ansprechpartner.</p>
+      </div>
+      <div class="svc">
+        <article>
+          <h3 data-i="s1t">Social-Media-Content</h3>
+          <div>
+            <p data-i="s1p">Kurzvideos, Reels, Shorts und Thumbnails für Ihren Kanal. Von der Idee über Bild und Ton bis zur fertigen Datei.</p>
+            <ul class="tags"><li data-i="s1a">Shorts &amp; Reels</li><li data-i="s1b">Thumbnails</li><li data-i="s1c">Untertitel DE / TR / EN</li></ul>
+          </div>
+        </article>
+        <article>
+          <h3 data-i="s2t">KI-Dienstleistungen</h3>
+          <div>
+            <p data-i="s2p">KI-Assistenten für Ihren Betrieb, KI-Stimmen und Werbevideos mit KI-Avatar. Wir richten alles ein und erklären es so, dass es im Alltag läuft.</p>
+            <ul class="tags"><li data-i="s2a">KI-Assistent</li><li data-i="s2b">KI-Stimme</li><li data-i="s2c">Werbevideo mit Avatar</li></ul>
+            <a class="more" href="#marken" data-i="s2l">KI-Assistenten bei XenoSmart</a>
+          </div>
+        </article>
+        <article>
+          <h3 data-i="s3t">Leads</h3>
+          <div>
+            <p data-i="s3p">Neue Kundenanfragen für Ihr Geschäft. Sie erhalten Kontakte von Menschen, die Ihre Leistung gerade suchen.</p>
+            <ul class="tags"><li data-i="s3a">Kundenanfragen</li><li data-i="s3b">Kampagnen</li><li data-i="s3c">Auswertung</li></ul>
+          </div>
+        </article>
+        <article>
+          <h3 data-i="s4t">Online-Shop</h3>
+          <div>
+            <p data-i="s4p">Ausgewählte kleine Artikel, direkt online bestellt. Dazu die Comics zu unseren Serien.</p>
+            <a class="more" href="https://payhip.com/1453COMIC" data-i="s4l">Zum Comic-Shop</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="marken">
+    <div class="wrap">
+      <div class="head">
+        <h2 data-i="brT">Unsere Marken</h2>
+        <p data-i="brS">Alles unter dem Dach von Bukalemun Studios.</p>
+      </div>
+      <div class="brands">
+        <article class="bcard">
+          <div>
+            <h3>XenoSmart</h3>
+            <p class="tag" data-i="b1s">KI-Assistenten für lokale Betriebe</p>
+          </div>
+          <p data-i="b1p">XenoSmart richtet KI-Assistenten für Barbershops, Hausverwaltungen und andere lokale Betriebe ein. Der Assistent beantwortet WhatsApp-Nachrichten, bucht Termine und sortiert E-Mails vor, rund um die Uhr.</p>
+          <div class="chat" aria-label="Beispiel-Chat">
+            <span class="bub me" data-i="ch1">Hi, habt ihr Samstag noch was frei? Haare + Bart</span>
+            <span class="bub bot" data-i="ch2">Klar! Samstag ist noch frei: 10:15, 11:30 oder 14:00.</span>
+            <span class="bub me" data-i="ch3">11:30 bitte</span>
+            <span class="bub bot" data-i="ch4">Gebucht: Sa., 11:30 Uhr. Am Freitag kommt eine Erinnerung.</span>
+            <small data-i="chN">Beispiel von xenosmart.de</small>
+          </div>
+          <ul class="pk">
+            <li><b>Start</b><span data-i="b1d1">Chatbot für WhatsApp oder die Website. Beantwortet Fragen zu Zeiten, Preisen und Leistungen.</span></li>
+            <li><b>Business</b><span data-i="b1d2">Dazu Terminbuchung mit Kalender, Erinnerungen und vorsortierte E-Mails.</span></li>
+            <li><b>Premium</b><span data-i="b1d3">Eigener Assistent mit Stimme, angebunden an E-Mail, Kalender und Dokumente.</span></li>
+          </ul>
+          <ul class="tags"><li data-i="b1c1">Barbershops &amp; Friseure</li><li data-i="b1c2">Hausverwaltungen</li><li data-i="b1c3">Handwerk</li><li data-i="b1c4">Gastronomie &amp; Praxen</li></ul>
+          <p data-i="b1price">Pakete ab 490&nbsp;€ einmalig und 49&nbsp;€ im Monat.</p>
+          <div class="bl"><a href="https://xenosmart.de/" data-i="b1l">Zu xenosmart.de</a></div>
+        </article>
+
+        <article class="bcard tank">
+          <div>
+            <h3>Tankdoktor</h3>
+            <p class="tag" data-i="b2s">Falschtank-Notdienst, rund um die Uhr</p>
+          </div>
+          <div class="big" aria-hidden="true">24/7</div>
+          <p data-i="b2p">Falsch getankt? Tankdoktor nimmt den Anruf an und schickt das nächste Partnerteam. Der Tank wird vor Ort abgepumpt und gespült, meist ohne Abschleppen. Den Festpreis hören Sie vorab am Telefon.</p>
+          <ul class="pk">
+            <li><b data-i="b2k1">Anruf</b><span data-i="b2d1">Sie sagen, was im Tank ist und wo Sie stehen. Der Motor bleibt aus.</span></li>
+            <li><b data-i="b2k2">Anfahrt</b><span data-i="b2d2">Zur Tankstelle, zum Parkplatz, zur Raststätte oder vor die Haustür.</span></li>
+            <li><b data-i="b2k3">Abpumpen</b><span data-i="b2d3">Tank und Leitungen werden geleert und gespült.</span></li>
+            <li><b data-i="b2k4">Weiterfahrt</b><span data-i="b2d4">Richtig tanken, starten, weiterfahren.</span></li>
+          </ul>
+          <ul class="tags"><li data-i="b2c1">Köln, Würselen und ganz NRW</li><li data-i="b2c2">Frankfurt und Rhein-Main</li><li data-i="b2c3">Bayern</li></ul>
+          <p data-i="b2n">Die passenden Erklärvideos laufen auf WAS WENN.</p>
+          <div class="bl"><a href="https://tankdoktor.de/" data-i="b2l">Zu tankdoktor.de</a><a href="https://falschtanknotdienst.de/">falschtanknotdienst.de</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="ablauf">
+    <div class="wrap">
+      <div class="head"><h2 data-i="stT">So läuft es ab</h2></div>
+      <ol class="steps">
+        <li><h3 data-i="st1t">Gespräch</h3><p data-i="st1p">Sie schreiben uns, was Sie brauchen. Wir klären Ziel, Umfang und Termin.</p></li>
+        <li><h3 data-i="st2t">Angebot</h3><p data-i="st2p">Sie bekommen ein Angebot mit Preis und Liefertermin.</p></li>
+        <li><h3 data-i="st3t">Lieferung</h3><p data-i="st3p">Sie erhalten die fertigen Dateien. Änderungen besprechen wir direkt.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="kontakt">
+    <div class="wrap contact">
+      <div>
+        <h2 data-i="ctT">Schreiben Sie uns</h2>
+        <p data-i="ctP">Sagen Sie kurz, worum es geht. Wir antworten auf Deutsch, Türkisch oder Englisch.</p>
+      </div>
+      <div class="side">
+        <a class="mail" href="mailto:info@bukalemunstudios.de">info@bukalemunstudios.de</a>
+        <div class="act">
+          <a class="btn main sm" href="https://wa.me/491789223636" data-i="waBtn">Auf WhatsApp schreiben</a>
+          <a class="btn sm" href="https://www.youtube.com/@bukalemunstudios">YouTube: Bukalemun Studios</a>
+          <a class="btn sm" href="https://www.youtube.com/@waswenn6767">YouTube: WAS WENN</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="sites">
+      <b data-i="ftL">Unsere Seiten</b>
+      <a href="https://bukalemunstudios.de/">bukalemunstudios.de</a>
+      <a href="/1453/">1453</a>
+      <a href="https://xenosmart.de/">xenosmart.de</a>
+      <a href="https://tankdoktor.de/">tankdoktor.de</a>
+      <a href="https://falschtanknotdienst.de/">falschtanknotdienst.de</a>
+      <a href="https://payhip.com/1453COMIC">Comic-Shop</a>
+    </div>
+    <div class="row">
+      <span>© 2026 Bukalemun Studios, Köln</span>
+      <span data-i="slogan">Jede Geschichte hat ihre Farbe.</span>
+    </div>
+    <details id="impressum">
+      <summary>Impressum · Künye · Legal notice</summary>
+      <div>
+        <p><strong>Angaben gemäß § 5 DDG</strong><br>Bukalemun Studios<br>Inhaber: Timur Özkan<br>Iltisweg 8<br>51147 Köln</p>
+        <p><strong>Kontakt</strong><br>E-Mail: info@bukalemunstudios.de</p>
+        <p><strong>Umsatzsteuer</strong><br>Kleinunternehmer gemäß § 19 UStG. Es wird keine Umsatzsteuer ausgewiesen.</p>
+        <p><strong>Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV)</strong><br>Timur Özkan, Anschrift wie oben.</p>
+      </div>
+    </details>
+    <details id="datenschutz">
+      <summary>Datenschutz · Gizlilik · Privacy policy</summary>
+      <div>
+        <p><strong>Verantwortlicher</strong><br>Timur Özkan, Bukalemun Studios, Iltisweg 8, 51147 Köln, info@bukalemunstudios.de.</p>
+        <p><strong>Hosting</strong><br>Diese Seite liegt bei Vercel (Vercel Inc., USA). Beim Aufruf verarbeitet Vercel technisch notwendige Daten: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite sowie Angaben zu Browser und Betriebssystem. Das ist erforderlich, um die Seite auszuliefern und Angriffe abzuwehren. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Dabei können Daten in die USA übertragen werden; die Übermittlung stützt sich auf das EU-US Data Privacy Framework bzw. auf Standardvertragsklauseln.</p>
+        <p><strong>Besucherstatistik</strong><br>Wir zählen Besuche mit Vercel Web Analytics. Dabei werden keine Cookies gesetzt und nichts auf Ihrem Gerät gespeichert. Erfasst werden je Seitenaufruf Zeitpunkt, aufgerufene Seite, verweisende Seite, ungefähres Land und Region, Browser, Betriebssystem und Gerätetyp. Besucher werden nur über einen Hashwert aus der Anfrage wiedererkannt, der nach 24 Stunden verworfen wird. Eine Zuordnung zu Ihrer Person oder eine Verfolgung über andere Websites findet nicht statt; wir sehen nur zusammengefasste Zahlen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist, unser Angebot zu verbessern. Mit einem Inhaltsblocker in Ihrem Browser können Sie die Zählung verhindern.</p>
+        <p><strong>Cookies, Schriften und Sprache</strong><br>Diese Seite setzt keine Cookies und nutzt keine Werbedienste. Beim Aufruf werden keine Schriften, Bilder oder Skripte von fremden Servern geladen; die Schriften liegen auf unserem Server. Ihr Browser merkt sich nur die gewählte Sprache auf Ihrem Gerät.</p>
+        <p><strong>Videos von YouTube</strong><br>Die Vorschaubilder der Videos liegen auf unserem Server. Erst wenn Sie ein Video anklicken, wird der Player von YouTube geladen (youtube-nocookie.com, Google Ireland Limited). Dabei erhält YouTube Ihre IP-Adresse und erfährt, welches Video Sie abspielen. Grundlage ist Ihre Einwilligung durch den Klick, Art. 6 Abs. 1 lit. a DSGVO. Es gelten die Datenschutzbestimmungen von Google.</p>
+        <p><strong>Kontakt per E-Mail und WhatsApp</strong><br>Wenn Sie uns schreiben, verwenden wir Ihre Angaben nur, um Ihre Anfrage zu bearbeiten. Für WhatsApp gelten zusätzlich die Datenschutzbestimmungen von WhatsApp Ireland Limited. Wenn Sie das nicht möchten, schreiben Sie uns bitte eine E-Mail.</p>
+        <p><strong>Externe Links</strong><br>Links zu YouTube, Payhip, WhatsApp, xenosmart.de, tankdoktor.de und falschtanknotdienst.de führen zu anderen Seiten. Dort gelten die Datenschutzbestimmungen der jeweiligen Seite.</p>
+        <p><strong>Ihre Rechte</strong><br>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch sowie auf Beschwerde bei einer Aufsichtsbehörde, in NRW bei der Landesbeauftragten für Datenschutz und Informationsfreiheit.</p>
+      </div>
+    </details>
+  </div>
+</footer>
+
+<dialog id="player" aria-labelledby="pt">
+  <div class="pbar"><strong id="pt"></strong><a id="pyt" href="https://www.youtube.com/" target="_blank" rel="noopener" data-i="onYT">Auf YouTube öffnen</a><button type="button" id="pclose" aria-label="Schließen">×</button></div>
+  <div class="frame" id="pframe"></div>
+</dialog>
+
+<script>
+const T={
+tr:{
+ nav1:"Videolar",nav2:"Projeler",nav3:"Hizmetler",nav5:"Markalar",nav4:"İletişim",
+ h1:"Her hikâyenin bir <em>rengi var.</em>",
+ lead:"Köln'deki Bukalemun Studios YouTube için diziler ve kısa videolar üretir, işletmelere yapay zekâ asistanı kurar ve yeni müşteri talepleri getirir. Türkçe, Almanca ve İngilizce.",
+ cta1:"Videoları izleyin",cta2:"Proje için yazın",
+ tn0:"Stüdyo",tf0:"Köln'den içerik ve yapay zekâ",tf1:"Üç dilde 36 bölüm",tf2:"100'den fazla video",tf3:"İşletmelere yapay zekâ asistanı",tf4:"7/24 acil servis",
+ cp0:"Tek stüdyo, birçok hikâye. Her birinin kendi rengi var.",ca0:"Tüm projelere bakın",
+ cp1:"1453 – İstanbul'un Fethi. Çizgi dizimizin tamamı YouTube'da.",ca1:"12 bölümün tamamı",
+ cp2:"WAS WENN. Her videoda tek soru; 30 saniyede ya da uzun bölümlerde.",
+ cp3:"XenoSmart. Asistan WhatsApp'ı yanıtlar, randevu alır, e-postaları düzenler.",
+ cp4:"Tankdoktor. Aramayı biz karşılar, en yakın ekibi göndeririz.",
+ sg1:"Yanlış yakıt mı?",sg2:"Motoru çalıştırmayın.",
+ vT:"YouTube'da yayında",vS:"İki kanal, 170'ten fazla video. Tıkladığınızda video burada oynar; YouTube oynatıcısı ancak o zaman yüklenir.",
+ c1p:"1453 – İstanbul'un Fethi: çizgi dizinin 12 bölümünün tamamı.",c1a:"Tüm oynatma listesi",cOpen:"Kanalı aç",
+ c2p:"Her videoda tek soru: Ya öyle olsaydı? 30 saniyede bilgi ve uzun bölümler.",onYT:"YouTube'da aç",
+ pjT:"Tüm projeler tek bakışta",pjS:"Neler bitti, neler sürüyor, sırada ne var. Durum: Aralık 2026.",
+ g1:"Kendi yapımlarımız",g2:"Markalar",g3:"İşletmeler için",g3n:"Müşteri projelerini ancak müşteri onay verdikten sonra adıyla anarız.",
+ sDone:"Tamamlandı",sShop:"Mağazada",sRun:"Devam ediyor",sWip:"Hazırlanıyor",sDev:"Geliştiriliyor",sLive:"Yayında",sPrep:"Hazırlık aşamasında",
+ r1t:"1453 – İstanbul'un Fethi",r1p:"Çizgi dizi: 12 bölüm, her biri Türkçe, Almanca ve İngilizce.",
+ r2t:"1453 – Çizgi romanlar",r2p:"Diziye eşlik eden 12 çizgi roman, mağazadan indirilebilir.",
+ r3p:"Kendi kanalında bilgi Shorts'ları ve uzun videolar, üç dilde.",
+ r4p:"Küçük çocuklar için kısa animasyonlar: sayılar, renkler ve ilk kelimeler.",
+ r5t:"Black Friday (Kara Cuma)",r5p:"Ruhr bölgesi ile İstanbul arasında geçen polisiye dizi. Sekiz bölüm planlanıyor.",
+ r6p:"Yerel işletmeler için yapay zekâ asistanları: WhatsApp, randevu ve e-posta.",
+ r7p:"7/24 yanlış yakıt acil servisi, bölgedeki partner işletmelerle.",
+ r8t:"Yapay zekâ avatarlı reklam videoları",r8p:"Avatarımız Yusuf dükkânları ve ürünleri tanıtır; Türkçe ve Almanca.",
+ r9t:"Bir oto servis için reklam videoları",r9p:"Sosyal medya için kısa klipler, Rhein-Main bölgesi.",
+ r10t:"Berber Dijital Paketi",r10p:"Randevu, müşteri sadakati ve sipariş tek pakette.",
+ r11t:"Bir kuyumcu için altın fiyatı uygulaması",r11p:"Müşteriler için günlük güncel fiyatlar, üç dilde.",
+ r12t:"Bir blog yazarı için marka kimliği",r12p:"Logo, kanal görselleri ve blog stili.",
+ svcT:"Sizin için ne yapıyoruz",svcS:"Dört alan, tek muhatap.",
+ s1t:"Sosyal medya içeriği",s1p:"Kanalınız için kısa videolar, Reels, Shorts ve kapak görselleri. Fikirden görüntü ve sese, hazır dosyaya kadar.",
+ s1a:"Shorts ve Reels",s1b:"Kapak görselleri",s1c:"Altyazı DE / TR / EN",
+ s2t:"Yapay zekâ hizmetleri",s2p:"İşletmeniz için yapay zekâ asistanı, yapay zekâ sesleri ve avatarlı reklam videoları. Her şeyi kurar, günlük işte çalışacak şekilde anlatırız.",
+ s2a:"YZ asistanı",s2b:"YZ sesi",s2c:"Avatarlı reklam videosu",s2l:"XenoSmart ile yapay zekâ asistanı",
+ s3t:"Müşteri talepleri",s3p:"İşiniz için yeni müşteri talepleri. Hizmetinizi şu anda arayan kişilerin iletişim bilgilerini alırsınız.",
+ s3a:"Talepler",s3b:"Kampanyalar",s3c:"Raporlama",
+ s4t:"Online mağaza",s4p:"Seçilmiş küçük ürünler, doğrudan internetten sipariş. Ayrıca dizilerimizin çizgi romanları.",s4l:"Çizgi roman mağazası",
+ brT:"Markalarımız",brS:"Hepsi Bukalemun Studios çatısı altında.",
+ b1s:"Yerel işletmeler için yapay zekâ asistanları",b1p:"XenoSmart berberlere, mülk yönetimlerine ve diğer yerel işletmelere yapay zekâ asistanı kurar. Asistan WhatsApp mesajlarını yanıtlar, randevu alır ve e-postaları düzenler; 7/24 çalışır.",
+ ch1:"Selam, cumartesi boş yer var mı? Saç + sakal",ch2:"Tabii! Cumartesi müsait saatler: 10:15, 11:30 veya 14:00.",ch3:"11:30 olsun",ch4:"Randevunuz alındı: Cumartesi 11:30. Cuma günü hatırlatma gelecek.",chN:"xenosmart.de'den örnek",
+ b1d1:"WhatsApp veya web sitesi için sohbet botu. Saatler, fiyatlar ve hizmetlerle ilgili soruları yanıtlar.",b1d2:"Ek olarak takvimli randevu, hatırlatmalar ve düzenlenmiş e-postalar.",b1d3:"Sesli, size özel asistan; e-posta, takvim ve belgelere bağlı.",
+ b1c1:"Berber ve kuaförler",b1c2:"Mülk yönetimleri",b1c3:"Zanaatkârlar",b1c4:"Restoran ve muayenehaneler",
+ b1price:"Paketler bir kez 490&nbsp;€ ve aylık 49&nbsp;€'dan başlar.",b1l:"xenosmart.de sitesine git",
+ b2s:"Yanlış yakıt acil servisi, 7/24",b2p:"Yanlış yakıt mı aldınız? Tankdoktor aramayı karşılar ve en yakın partner ekibi gönderir. Depo yerinde boşaltılır ve yıkanır; çoğu zaman çekiciye gerek kalmaz. Sabit fiyatı telefonda önceden öğrenirsiniz.",
+ b2k1:"Arama",b2d1:"Depoda ne olduğunu ve nerede olduğunuzu söylersiniz. Motor kapalı kalır.",b2k2:"Yola çıkış",b2d2:"Benzin istasyonuna, otoparka, dinlenme tesisine veya kapınızın önüne.",b2k3:"Boşaltma",b2d3:"Depo ve hatlar boşaltılır ve yıkanır.",b2k4:"Devam",b2d4:"Doğru yakıtı alın, çalıştırın, yola devam edin.",
+ b2c1:"Köln, Würselen ve tüm NRW",b2c2:"Frankfurt ve Rhein-Main",b2c3:"Bavyera",b2n:"Konuyla ilgili açıklayıcı videolar WAS WENN kanalında.",b2l:"tankdoktor.de sitesine git",
+ stT:"Nasıl çalışıyoruz",
+ st1t:"Görüşme",st1p:"Neye ihtiyacınız olduğunu yazarsınız. Hedefi, kapsamı ve tarihi netleştiririz.",
+ st2t:"Teklif",st2p:"Fiyat ve teslim tarihi içeren bir teklif alırsınız.",
+ st3t:"Teslim",st3p:"Hazır dosyaları alırsınız. Değişiklikleri doğrudan konuşuruz.",
+ ctT:"Bize yazın",ctP:"Konuyu kısaca anlatın. Türkçe, Almanca veya İngilizce cevap veririz.",waBtn:"WhatsApp'tan yazın",
+ ftL:"Sitelerimiz",slogan:"Her hikâyenin bir rengi var."
+},
+en:{
+ nav1:"Videos",nav2:"Projects",nav3:"Services",nav5:"Brands",nav4:"Contact",
+ h1:"Every story has its <em>colour.</em>",
+ lead:"Bukalemun Studios in Cologne produces series and short videos for YouTube, sets up AI assistants for businesses and brings in new customer enquiries. In German, Turkish and English.",
+ cta1:"Watch the videos",cta2:"Start a project",
+ tn0:"Studio",tf0:"Content and AI from Cologne",tf1:"36 episodes in three languages",tf2:"More than 100 videos",tf3:"AI assistants for businesses",tf4:"Emergency service, around the clock",
+ cp0:"One studio, many stories. Each gets its own colour.",ca0:"See all projects",
+ cp1:"1453 – The Fall of Constantinople. Our drawn series, complete on YouTube.",ca1:"All 12 episodes",
+ cp2:"WAS WENN. One question per video, in 30 seconds or in long episodes.",
+ cp3:"XenoSmart. The assistant answers WhatsApp, books appointments and sorts email.",
+ cp4:"Tankdoktor. We take the call and send the nearest crew.",
+ sg1:"Wrong fuel?",sg2:"Leave the engine off.",
+ vT:"Now on YouTube",vS:"Two channels, more than 170 videos. One click plays the video here; only then does the YouTube player load.",
+ c1p:"1453 – The Fall of Constantinople: all 12 episodes of the drawn series.",c1a:"Full playlist",cOpen:"Open channel",
+ c2p:"One question per video: what if …? Knowledge in 30 seconds and in long episodes.",onYT:"Open on YouTube",
+ pjT:"All projects at a glance",pjS:"What is finished, what is running and what comes next. As of December 2026.",
+ g1:"Our own formats",g2:"Brands",g3:"For businesses",g3n:"We only name client projects once the client has agreed.",
+ sDone:"Completed",sShop:"In the shop",sRun:"Running",sWip:"In the works",sDev:"In development",sLive:"Online",sPrep:"In preparation",
+ r1t:"1453 – The Fall of Constantinople",r1p:"Drawn series: 12 episodes, each in German, Turkish and English.",
+ r2t:"1453 – The comics",r2p:"12 comics to go with the series, as downloads in the shop.",
+ r3p:"Knowledge Shorts and long videos on its own channel, in three languages.",
+ r4p:"Short animations for small children: numbers, colours and first words.",
+ r5t:"Black Friday",r5p:"Crime series set between the Ruhr area and Istanbul. Eight episodes are planned.",
+ r6p:"AI assistants for local businesses: WhatsApp, appointments and email.",
+ r7p:"Wrong-fuel emergency service around the clock, with partner crews on site.",
+ r8t:"Ad videos with an AI avatar",r8p:"Our avatar Yusuf presents shops and products, in German and Turkish.",
+ r9t:"Ad videos for a car workshop",r9p:"Short clips for social media, Rhine-Main area.",
+ r10t:"Digital package for barbers",r10p:"Appointments, customer loyalty and orders in one package.",
+ r11t:"Gold price app for a jeweller",r11p:"Daily updated prices for customers, in three languages.",
+ r12t:"Brand identity for a blogger",r12p:"Logo, channel graphics and blog style.",
+ svcT:"What we do for you",svcS:"Four areas, one contact.",
+ s1t:"Social media content",s1p:"Short videos, Reels, Shorts and thumbnails for your channel. From the idea through picture and sound to the finished file.",
+ s1a:"Shorts &amp; Reels",s1b:"Thumbnails",s1c:"Subtitles DE / TR / EN",
+ s2t:"AI services",s2p:"AI assistants for your business, AI voices and ad videos with an AI avatar. We set everything up and explain it so it works day to day.",
+ s2a:"AI assistant",s2b:"AI voice",s2c:"Avatar ad video",s2l:"AI assistants at XenoSmart",
+ s3t:"Leads",s3p:"New customer enquiries for your business. You receive contacts from people who are looking for your service right now.",
+ s3a:"Enquiries",s3b:"Campaigns",s3c:"Reporting",
+ s4t:"Online shop",s4p:"Selected small items, ordered directly online. Plus the comics that go with our series.",s4l:"Go to the comic shop",
+ brT:"Our brands",brS:"All under the roof of Bukalemun Studios.",
+ b1s:"AI assistants for local businesses",b1p:"XenoSmart sets up AI assistants for barbershops, property managers and other local businesses. The assistant answers WhatsApp messages, books appointments and sorts emails, around the clock.",
+ ch1:"Hi, any slots left on Saturday? Haircut + beard",ch2:"Sure! Free on Saturday: 10:15, 11:30 or 14:00.",ch3:"11:30 please",ch4:"Booked: Sat, 11:30. You'll get a reminder on Friday.",chN:"Example from xenosmart.de",
+ b1d1:"Chatbot for WhatsApp or the website. Answers questions about hours, prices and services.",b1d2:"Plus calendar booking, reminders and pre-sorted email.",b1d3:"Your own assistant with a voice, connected to email, calendar and documents.",
+ b1c1:"Barbershops &amp; hair salons",b1c2:"Property managers",b1c3:"Trades",b1c4:"Restaurants &amp; practices",
+ b1price:"Packages from €490 one-time and €49 a month.",b1l:"Go to xenosmart.de",
+ b2s:"Wrong-fuel emergency service, around the clock",b2p:"Wrong fuel? Tankdoktor takes the call and sends the nearest partner crew. The tank is drained and flushed on the spot, usually without towing. You hear the fixed price on the phone first.",
+ b2k1:"Call",b2d1:"You say what went into the tank and where you are. The engine stays off.",b2k2:"Arrival",b2d2:"To the petrol station, the car park, the services or your front door.",b2k3:"Draining",b2d3:"The tank and fuel lines are emptied and flushed.",b2k4:"Drive on",b2d4:"Fill up with the right fuel, start, drive on.",
+ b2c1:"Cologne, Würselen and all of NRW",b2c2:"Frankfurt and Rhine-Main",b2c3:"Bavaria",b2n:"The matching explainer videos run on WAS WENN.",b2l:"Go to tankdoktor.de",
+ stT:"How it works",
+ st1t:"Conversation",st1p:"You tell us what you need. We settle the goal, the scope and the date.",
+ st2t:"Quote",st2p:"You receive a quote with a price and a delivery date.",
+ st3t:"Delivery",st3p:"You receive the finished files. We discuss changes directly.",
+ ctT:"Write to us",ctP:"Tell us briefly what it is about. We reply in German, Turkish or English.",waBtn:"Message us on WhatsApp",
+ ftL:"Our sites",slogan:"Every story has its colour."
+}};
+
+/* Videos. Jede Folge von 1453 gibt es als eigenes Video je Sprache. */
+const U={de:{ep:"Folge",close:"Schließen",prev:"zurück",next:"weiter",stop:"Wechsel anhalten",go:"Wechsel fortsetzen",pl:"PLDvmKZCnk2ns"},
+         tr:{ep:"Bölüm",close:"Kapat",prev:"geri",next:"ileri",stop:"Geçişi durdur",go:"Geçişi sürdür",pl:"PLUBo1BOD0wMo"},
+         en:{ep:"Episode",close:"Close",prev:"back",next:"next",stop:"Pause rotation",go:"Resume rotation",pl:"PLcPIAxiyj24w"}};
+const EP=[
+ {d:"5:27",de:["q7D1Njc6pus","Die Stadt der Städte"],tr:["iaKG2cuHbdc","Şehirlerin Şehri"],en:["1WVWq9TbVyE","The City of Cities"]},
+ {d:"8:14",de:["IB1SkugkEsA","Der junge Sultan"],tr:["bM-ywqU66ow","Genç Sultan"],en:["zkNa1mvTEVs","The Young Sultan"]},
+ {d:"6:32",de:["wNCFkKAOHNc","Der letzte Kaiser"],tr:["FAZL_S1JYJQ","Son İmparator"],en:["puKPnjT6Luk","The Last Emperor"]},
+ {d:"6:11",de:["jWv0OTGPvp0","Die Festung am Bosporus"],tr:["LCKNn5pby40","Boğaz'daki Kale"],en:["qwaRy4gM90c","The Fortress on the Bosphorus"]},
+ {d:"4:38",de:["fI4SYZEDnVo","Urbans Kanone"],tr:["hRVIBXXSoF4","Urban'ın Topu"],en:["53PgA_OwiXU","Urban's Cannon"]},
+ {d:"3:56",de:["mCJaBpC-I94","Die Belagerung beginnt"],tr:["swRXE12PyeE","Kuşatma Başlıyor"],en:["x3bvoJIzbM8","The Siege Begins"]},
+ {d:"3:38",de:["R5y52JIYepE","Die Kette im Goldenen Horn"],tr:["NP5WxNeWHF0","Haliç'teki Zincir"],en:["g6grxk58g3U","The Chain in the Golden Horn"]},
+ {d:"2:54",de:["kxbKrShuH7I","Schiffe über Land"],tr:["o8QxlzR_uU8","Karadan Yürüyen Gemiler"],en:["JWhBBar8Pm0","Ships over Land"]},
+ {d:"2:56",de:["en_HkDAac1A","Krieg unter der Erde"],tr:["xi-3_V5eC1A","Yer Altında Savaş"],en:["fM7mhBDZpRg","War Underground"]},
+ {d:"3:17",de:["PKKrSCzsVzw","Vorzeichen"],tr:["Nfvxdnv3d-k","Alametler"],en:["qdHTN1JpOMU","Omens"]},
+ {d:"2:58",de:["G_sDJIaxwiU","Der 29. Mai"],tr:["Y8y281sDklU","29 Mayıs"],en:["OGuQgokw6qs","29 May"]},
+ {d:"2:35",de:["wxNEK1oFqDo","Istanbul"],tr:["7FSaEBL6UUE","İstanbul"],en:["KdNNJ9P3mzM","Istanbul"]}
+];
+const WW=[
+ {de:["F9PBld-5VRo","Der Weihnachtsmann kommt aus der Türkei – die wahre Geschichte","18:46"],tr:["F9PBld-5VRo","Noel Baba aslında Antalyalı! Gerçek hikâye","18:46"],en:["F9PBld-5VRo","Santa Claus is from Turkey – the true story","18:46"]},
+ {de:["9M_e116s5Qg","Zemzem: 1 Million Liter am Tag aus einem Brunnen in der Wüste","17:13"],tr:["9M_e116s5Qg","Zemzem: Çölün ortasında günde 1 milyon litre veren kuyu","17:13"],en:["9M_e116s5Qg","Zamzam: One Well, a Million Litres a Day in the Desert","17:13"]},
+ {de:["XizaVKR6v2s","Lohnt sich Arbeiten in Deutschland noch? Wir haben nachgerechnet","17:18"],tr:["XizaVKR6v2s","Almanya'da çalışmak mı, Jobcenter mı? Hesapladık","17:18"],en:["XizaVKR6v2s","Is Work Worth It in Germany? We Did the Maths","17:18"]},
+ {de:["iXPT_-mlBwk","333, 585, 750: Wie viel Gold steckt wirklich in deinem Schmuck?","10:23"],tr:["PmSE_gmOMyw","22 Ayar Bileziğin 1/12'si Altın Değil! Ayar Nedir, Çeyrek Kaç Gram?","8:44"],en:["eGZIST0kXXM","10K vs 14K vs 18K vs 24K: How Much Gold Is Really in Your Jewelry?","9:41"]},
+ {de:["vQ0i3DF2tuM","Falsch getankt? 15 Mythen, die fast jeder glaubt","4:54"],tr:["vQ0i3DF2tuM","Yanlış yakıt mı aldın? Neredeyse herkesin inandığı 15 efsane","4:54"],en:["vQ0i3DF2tuM","Wrong fuel? 15 myths almost everyone believes","4:54"]},
+ {de:["za1iEZrl-uo","GTA 6: 12 Dinge, die du noch nicht wusstest","4:15"],tr:["za1iEZrl-uo","GTA 6: Henüz bilmediğin 12 şey","4:15"],en:["za1iEZrl-uo","GTA 6: 12 things you didn't know yet","4:15"]}
+];
+const SH=[
+ {id:"9j93inokDjg",d:"0:25",de:"Was passiert, wenn die Erde plötzlich aufhört, sich zu drehen?",tr:"Dünya aniden dönmeyi bıraksa ne olur?",en:"What if the Earth suddenly stopped spinning?"},
+ {id:"tYHKr0ONNIU",d:"0:25",de:"Ein Blitz ist fünfmal heißer als die Sonne!",tr:"Yıldırım Güneş'ten beş kat daha sıcak!",en:"Lightning is five times hotter than the Sun!"},
+ {id:"hlF10p6UBy0",d:"0:27",de:"Dieser Hai ist älter als Mozart!",tr:"Bu köpekbalığı Mozart'tan yaşlı!",en:"This shark is older than Mozart!"},
+ {id:"xGf9phkhIiI",d:"0:23",de:"Ein Oktopus hat 3 Herzen und blaues Blut!",tr:"Ahtapotun 3 kalbi ve mavi kanı var!",en:"An octopus has 3 hearts and blue blood!"}
+];
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function card(id,title,dur,kicker,tall){
+  const w=tall?270:480,h=tall?480:270;
+  return `<li><a class="vcard" href="https://www.youtube.com/watch?v=${id}" data-id="${id}"${tall?' data-tall="1"':''} data-title="${esc(title)}">`
+   +`<span class="th"><img src="/v/${id}.webp" alt="" width="${w}" height="${h}" loading="lazy" decoding="async"><span class="pl" aria-hidden="true"></span><span class="dur">${dur}</span></span>`
+   +(kicker?`<span class="vk">${kicker}</span>`:"")+`<span class="vt">${esc(title)}</span></a></li>`;
+}
+let lang="de";
+function renderVideos(l){
+  const u=U[l];
+  $("r1453").innerHTML=EP.map((e,i)=>card(e[l][0],e[l][1],e.d,u.ep+" "+(i+1),false)).join("");
+  $("rww").innerHTML=WW.map(v=>card(v[l][0],v[l][1],v[l][2],"",false)).join("");
+  $("rsh").innerHTML=SH.map(v=>card(v.id,v[l],v.d,"",true)).join("");
+  $("pl1453").href="https://www.youtube.com/playlist?list="+u.pl;
+  const e=EP[0][l],h=$("h1453");
+  h.href="https://www.youtube.com/watch?v="+e[0];h.dataset.id=e[0];h.dataset.title="1453 · "+u.ep+" 1: "+e[1];h.setAttribute("aria-label",h.dataset.title);
+  $("h1453i").src="/v/l/"+e[0]+".webp";
+  const z=WW[1][l],hw=$("hww");hw.dataset.title=z[1];hw.setAttribute("aria-label",z[1]);
+  $("pclose").setAttribute("aria-label",u.close);
+  document.querySelectorAll(".arrows button").forEach(b=>b.setAttribute("aria-label",b.dataset.d==="1"?u.next:u.prev));
+  document.querySelectorAll(".rail").forEach(r=>r.scrollLeft=0);
+  syncPause();
+}
+
+/* Bühne: wechselt von selbst durch die Geschichten, bis jemand eine auswählt oder anhält */
+const hero=document.querySelector(".hero"),tabs=[...hero.querySelectorAll("[role=tab]")],stories=[...hero.querySelectorAll(".story")],pauseB=$("pause");
+let cur=0,auto=!matchMedia("(prefers-reduced-motion:reduce)").matches,hold=false,timer=null;
+function syncPause(){pauseB.setAttribute("aria-pressed",String(!auto));pauseB.setAttribute("aria-label",auto?U[lang].stop:U[lang].go);}
+function tick(){
+  clearTimeout(timer);
+  const run=auto&&!hold;
+  hero.classList.remove("auto");
+  if(run){void hero.offsetWidth;hero.classList.add("auto");timer=setTimeout(()=>show((cur+1)%tabs.length),6500);}
+}
+function show(i,byUser){
+  cur=i;hero.dataset.s=tabs[i].dataset.s;
+  tabs.forEach((t,j)=>{t.setAttribute("aria-selected",String(j===i));t.tabIndex=j===i?0:-1;});
+  stories.forEach((s,j)=>{s.classList.toggle("on",j===i);s.inert=j!==i;});
+  const strip=tabs[i].parentNode;
+  if(strip.scrollWidth>strip.clientWidth)strip.scrollTo({left:Math.max(0,tabs[i].offsetLeft-strip.offsetLeft-24),behavior:"smooth"});
+  if(byUser){auto=false;syncPause();}
+  tick();
+}
+tabs.forEach((t,i)=>{
+  t.addEventListener("click",()=>show(i,true));
+  t.addEventListener("keydown",e=>{
+    if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;
+    const n=(i+(e.key==="ArrowRight"?1:tabs.length-1))%tabs.length;
+    show(n,true);tabs[n].focus();
+  });
+});
+pauseB.addEventListener("click",()=>{auto=!auto;syncPause();tick();});
+const stageBox=hero.querySelector(".stage");
+[stageBox,hero.querySelector(".tabs")].forEach(el=>{
+  el.addEventListener("mouseenter",()=>{hold=true;tick();});
+  el.addEventListener("mouseleave",()=>{hold=false;tick();});
+});
+document.addEventListener("visibilitychange",()=>{hold=document.hidden;tick();});
+
+const nodes=[...document.querySelectorAll("[data-i]")];
+T.de={};nodes.forEach(n=>T.de[n.dataset.i]=n.innerHTML);
+const TITLES={de:"Bukalemun Studios – Serien, Social-Media-Content, KI und Leads aus Köln",tr:"Bukalemun Studios – Diziler, sosyal medya içeriği, yapay zekâ ve müşteri talepleri · Köln",en:"Bukalemun Studios – Series, social media content, AI and leads from Cologne"};
+function setLang(l){
+  if(!T[l])l="de";
+  lang=l;
+  nodes.forEach(n=>{const v=T[l][n.dataset.i];if(v!==undefined)n.innerHTML=v;});
+  document.documentElement.lang=l;
+  document.title=TITLES[l];
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===l)));
+  renderVideos(l);
+  try{localStorage.setItem("bk-lang",l)}catch(e){}
+}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.l)));
+let start=null;try{start=localStorage.getItem("bk-lang")}catch(e){}
+if(!start){const n=(navigator.language||"de").slice(0,2).toLowerCase();start=T[n]?n:"de";}
+setLang(start);
+tick();
+
+/* Leisten blättern */
+document.querySelectorAll(".arrows button").forEach(b=>b.addEventListener("click",()=>{
+  const r=$(b.parentNode.dataset.for);
+  const smooth=!matchMedia("(prefers-reduced-motion:reduce)").matches;
+  r.scrollBy({left:Number(b.dataset.d)*r.clientWidth*.8,behavior:smooth?"smooth":"auto"});
+}));
+
+/* Player: YouTube wird erst beim Klick geladen */
+const dlg=$("player"),frame=$("pframe");
+function closePlayer(){frame.innerHTML="";if(dlg.open)dlg.close();}
+document.addEventListener("click",e=>{
+  const a=e.target.closest(".vcard");
+  if(!a||!dlg.showModal||e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0)return;
+  e.preventDefault();
+  if(auto){auto=false;syncPause();tick();}
+  const id=a.dataset.id;
+  dlg.classList.toggle("tall",a.dataset.tall==="1");
+  $("pt").textContent=a.dataset.title;
+  $("pyt").href=a.href;
+  const f=document.createElement("iframe");
+  f.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&rel=0";
+  f.title=a.dataset.title;
+  f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.allowFullscreen=true;
+  frame.innerHTML="";frame.appendChild(f);
+  dlg.showModal();
+});
+$("pclose").addEventListener("click",closePlayer);
+dlg.addEventListener("close",()=>{frame.innerHTML="";});
+dlg.addEventListener("click",e=>{if(e.target===dlg)closePlayer();});
+
+function openLegal(){const d=$(location.hash.slice(1));if(d&&d.tagName==="DETAILS")d.open=true;}
+addEventListener("hashchange",openLegal);openLegal();
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
